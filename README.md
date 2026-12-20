@@ -1,11 +1,17 @@
 # Burn Every Pixel — Android
 
-Native Android arcade game prototype inspired by the supplied reference screenshots. Original code and graphics.
+Native Android arcade prototype inspired by your reference screenshots. Replaces the previous repository contents.
 
-## Play
-Drag on the left to move; drag on the right to aim; hold FIRE to burn pixels. Gold, platinum, diamond and rainbow pixels pay more. Buy flame upgrades, pets and charms; open chests for cosmetic skins; defeat bosses for bonus coins. Progress saves locally.
+## Gameplay
+- Landscape touch controls: left joystick movement, right-side aiming, FIRE to burn.
+- Normal, gold, platinum, diamond and rainbow pixels with increasing coin rewards.
+- Flame power, range and width upgrades.
+- Companion pets and charms with gameplay bonuses.
+- Chests roll collectible flame skins.
+- Pixel Titan boss encounters and coin rewards.
+- Local saving for coins, upgrades, pets and charms.
 
 ## Build APK
-Push to main or manually run the Build Android APK workflow in Actions. Download the burn-every-pixel-debug-apk artifact from the completed run.
+GitHub Actions builds a debug APK on every push to main and can be started manually from Actions → Build Android APK. Download the burn-every-pixel-debug-apk artifact. The APK is app/build/outputs/apk/debug/app-debug.apk inside the artifact.
 
-Local: install JDK 17 and Android SDK, then run gradle wrapper once and ./gradlew assembleDebug.
+Java, Android Canvas, Gradle, AGP 8.6.1, JDK 17. Original implementation and no third-party game assets.
